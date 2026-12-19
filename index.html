@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Geldmanovitch</title>
+  </head>
+  <body>
+    <p><a id="back" href="geldmanovitch://auth">Zurück zu Geldmanovitch</a></p>
+    <script>
+      // Hand the bank's parameters (code, state or error) on to the app.
+      var target = 'geldmanovitch://auth' + window.location.search;
+      document.getElementById('back').href = target;
+      window.location.replace(target);
+    </script>
+  </body>
+</html>
